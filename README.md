@@ -1,12 +1,9 @@
 # Ogham-Stones-Data-Base-Maps-Project
-Compiling &amp; Analyzing Data 
 
-This project started as two student projects for Fall Semester 2026 at the University of Utah. The original datasets for each project are in their designated repo: 
-- Ogham Stones Data Analysis 
-- Ogham Stones Map
+### Background 
+This project began as two student projects for Fall Semester 2026 at the University of Utah for Analysis of Archaeological Data and Intro to GIS. The original datasets, reports, maps, analysis, and presentations are included and will be accessible on the website ogham.fieldwork.site at a later date. 
 
-
-#### The Datasets for these projects were compiled/extracted using R with data from: 
+### The Datasets for these projects were compiled/extracted using R with data from: 
 
 Esri Ireland. n.d. “Northern Ireland County Boundaries.” Https://Www.Arcgis.Com/Home/
   Item.Html?Id=8c103474c68f4917a06af2e3140aa08a#overview. Esri Ireland. https://
