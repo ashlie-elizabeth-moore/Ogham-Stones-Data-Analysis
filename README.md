@@ -1,4 +1,4 @@
-# Ogham-Stones-Analysis
+# Ogham-Stones-Data-Analysis
 
 ### Background 
 This project began as two student projects for Fall Semester 2026 at the University of Utah for Analysis of Archaeological Data and Intro to GIS. The original datasets, reports, maps, analysis, and presentations are included and will be accessible on the website ogham.fieldwork.site at a later date. 
