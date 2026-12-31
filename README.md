@@ -1,4 +1,4 @@
-# Ogham-Stones-Data-Analysis
+# Ogham-Stones-Data-Analysis-Project
 
 ### Background
 
